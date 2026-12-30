@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 #
 # gen-lock-obj.sh - Build tool to construct the lock object.
 #
