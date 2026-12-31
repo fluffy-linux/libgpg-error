@@ -241,7 +241,7 @@ AC_CHECK_HEADERS([locale.h stdint.h sys/select.h sys/time.h \
 AC_FUNC_STRERROR_R
 case "${host_os}" in
      mingw32*)
-     INSTALLSHELLPATH=/bin/sh
+     INSTALLSHELLPATH=/sw/bash/bin/sh
      AC_CHECK_FUNC([strerror_s])
      ;;
      solaris*)
@@ -250,7 +250,7 @@ case "${host_os}" in
      # Since Solaris 10, in addition strerror_r() exists.
      ;;
      *)
-     INSTALLSHELLPATH=/bin/sh
+     INSTALLSHELLPATH=/sw/bash/bin/sh
      AC_CHECK_FUNC([strerror_r], [],
 AC_MSG_WARN([[Without strerror_r, gpg_strerror_r might not be thread-safe]]))
      ;;

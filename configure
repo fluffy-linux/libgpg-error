@@ -17374,7 +17374,7 @@ fi
 
 case "${host_os}" in
      mingw32*)
-     INSTALLSHELLPATH=/bin/sh
+     INSTALLSHELLPATH=/sw/bash/bin/sh
      ac_fn_c_check_func "$LINENO" "strerror_s" "ac_cv_func_strerror_s"
 if test "x$ac_cv_func_strerror_s" = xyes
 then :
@@ -17388,7 +17388,7 @@ fi
      # Since Solaris 10, in addition strerror_r() exists.
      ;;
      *)
-     INSTALLSHELLPATH=/bin/sh
+     INSTALLSHELLPATH=/sw/bash/bin/sh
      ac_fn_c_check_func "$LINENO" "strerror_r" "ac_cv_func_strerror_r"
 if test "x$ac_cv_func_strerror_r" = xyes
 then :
