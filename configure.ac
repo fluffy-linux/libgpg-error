@@ -257,6 +257,10 @@ AC_MSG_WARN([[Without strerror_r, gpg_strerror_r might not be thread-safe]]))
 esac
 AC_SUBST(INSTALLSHELLPATH)
 
+# Where gpgrt-config looks for .pc files last: a search list, wildcards
+# allowed, given on configure's command line.
+AC_SUBST(PKGCONFIGDIRS)
+
 # We don't check 'fork' by configure script.  Use of fork is inferred from by
 # the target system (POSIX or Windows).
 # AC_FUNC_FORK
